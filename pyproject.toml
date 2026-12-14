@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "specgrade"
+version = "0.1.0"
+description = "Catch grading errors in garment measurement specs (tech pack size charts) before the factory cuts them."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Muhammad Hassaan" }]
+keywords = ["apparel", "garment", "tech-pack", "size-chart", "grading", "points-of-measure", "quality-control", "manufacturing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering",
+    "Intended Audience :: Manufacturing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+specgrade = "specgrade.cli:main"
+
+[project.urls]
+Repository = "https://github.com/hassaanop-commits/specgrade"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
